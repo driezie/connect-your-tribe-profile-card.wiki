@@ -1,4 +1,3 @@
-# Werklog 📅
 Bij deze werklog heb ik een dagelijkse bericht vermeld op welke dag wat ik heb ik heb gemaakt.
 
 ### Quick navigate
