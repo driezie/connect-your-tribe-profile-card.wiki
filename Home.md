@@ -1,6 +1,6 @@
 # Scroll door de wiki heen
 - [1. Analyse 🔎](https://github.com/driezie/connect-your-tribe-profile-card/wiki/1.-Analyse-%F0%9F%94%8E)
-- [2. Ontwerpen ✏️]()
+- [2. Ontwerpen ✏️](https://github.com/driezie/connect-your-tribe-profile-card/wiki/2.-Ontwerpen-%E2%9C%8F%EF%B8%8F)
 - [3. Bouwen 🛠️]()
 - [4. Testen 🧪]()
 - [5. Integreren 📈]()
