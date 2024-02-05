@@ -1,17 +1,18 @@
-# scroll door de wiki heen
-- [1. analyse🔎]()
-- [2. ontwerpen✏️]()
-- [3. bouwen🛠️]()
-- [4. testen🧪]()
-- [5. integreren📈]()
-- [werklog📅](https://github.com/driezie/connect-your-tribe-profile-card/wiki/Werklog-%F0%9F%93%85)
+# Scroll door de wiki heen
+- [1. Analyse🔎]()
+- [2. Ontwerpen✏️]()
+- [3. Bouwen🛠️]()
+- [4. Testen🧪]()
+- [5. Integreren📈]()
+- [Werklog📅](https://github.com/driezie/connect-your-tribe-profile-card/wiki/Werklog-%F0%9F%93%85)
 
-# navigeer door deze repository heen.
-- [code](https://github.com/driezie/connect-your-tribe-profile-card/)
-- [issues](https://github.com/driezie/connect-your-tribe-profile-card/issues)
+# Navigeer door deze repository heen.
+- [Bekijk code die ik heb gebruikt](https://github.com/driezie/connect-your-tribe-profile-card/)
+- [Bekijk alle issues](https://github.com/driezie/connect-your-tribe-profile-card/issues)
+- [Bekijk alle afgronde issues](https://github.com/driezie/connect-your-tribe-profile-card/issues?q=is%3Aissue+is%3Aclosed)
 
-# dod
- - [x] je hebt je visitekaartje gemaakt met node
- - [x] je kaartje gebruikt gegevens uit de rest api op whois.fdnd.nl
- - [ ] je kaartje is gepubliceerd via cyclic.sh
- - [ ] het eindresultaat en iteratieve werkwijze is gedocumenteerd in de wiki
+# DOD
+ - [x] Je hebt je visitekaartje gemaakt met node
+ - [x] Je kaartje gebruikt gegevens uit de rest api op whois.fdnd.nl
+ - [ ] Je kaartje is gepubliceerd via cyclic.sh
+ - [ ] Het eindresultaat en iteratieve werkwijze is gedocumenteerd in de wiki
