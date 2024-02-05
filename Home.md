@@ -11,7 +11,7 @@
 - [issues]()
 
 # dod
- - [ ] je hebt je visitekaartje gemaakt met node
- - [ ] je kaartje gebruikt gegevens uit de rest api op whois.fdnd.nl
+ - [x] je hebt je visitekaartje gemaakt met node
+ - [x] je kaartje gebruikt gegevens uit de rest api op whois.fdnd.nl
  - [ ] je kaartje is gepubliceerd via cyclic.sh
  - [ ] het eindresultaat en iteratieve werkwijze is gedocumenteerd in de wiki
