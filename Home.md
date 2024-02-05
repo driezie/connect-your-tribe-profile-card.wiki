@@ -1,10 +1,10 @@
 # Scroll door de wiki heen
-- [1. Analyse🔎]()
-- [2. Ontwerpen✏️]()
-- [3. Bouwen🛠️]()
-- [4. Testen🧪]()
-- [5. Integreren📈]()
-- [Werklog📅](https://github.com/driezie/connect-your-tribe-profile-card/wiki/Werklog-%F0%9F%93%85)
+- [1. Analyse 🔎]()
+- [2. Ontwerpen ✏️]()
+- [3. Bouwen 🛠️]()
+- [4. Testen 🧪]()
+- [5. Integreren 📈]()
+- [Werklog 📅](https://github.com/driezie/connect-your-tribe-profile-card/wiki/Werklog-%F0%9F%93%85)
 
 # Navigeer door deze repository heen.
 - [Bekijk code die ik heb gebruikt](https://github.com/driezie/connect-your-tribe-profile-card/)
