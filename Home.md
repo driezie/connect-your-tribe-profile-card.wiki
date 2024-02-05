@@ -4,11 +4,11 @@
 - [3. bouwen🛠️]()
 - [4. testen🧪]()
 - [5. integreren📈]()
-- [werklog📅]()
+- [werklog📅](https://github.com/driezie/connect-your-tribe-profile-card/wiki/Werklog-%F0%9F%93%85)
 
 # navigeer door deze repository heen.
-- [code]()
-- [issues]()
+- [code](https://github.com/driezie/connect-your-tribe-profile-card/)
+- [issues](https://github.com/driezie/connect-your-tribe-profile-card/issues)
 
 # dod
  - [x] je hebt je visitekaartje gemaakt met node
