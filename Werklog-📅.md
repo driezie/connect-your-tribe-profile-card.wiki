@@ -5,7 +5,7 @@ Bij deze werklog heb ik een dagelijkse bericht vermeld op welke dag wat ik heb i
 
 # Logs
 
-## 05-02-24
+## Dag 1 | Sprint 7 | Datum 05-02-24
 Vandaag hebben wij een workshop en uitleg gekregen over een server opzetten en werken met node.js. Hierbij hebben we ook informatie gekregen hoe je data van de api af kan halen door middel van een kleine demo. Onze opdracht is om de infomatie van onze profile-card van de eerste sprint ([bekijk hier]()) om deze te herbouwen via een API verbinding.
 
 ### wat heb je allemaal gedaan vandaag?
