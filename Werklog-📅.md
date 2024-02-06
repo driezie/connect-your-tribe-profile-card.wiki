@@ -1,7 +1,9 @@
 Bij deze werklog heb ik een dagelijkse bericht vermeld op welke dag wat ik heb ik heb gemaakt.
 
 ### Quick navigate
+
 - [Dag 1 | Sprint 7 | Datum 05-02-24](https://github.com/driezie/connect-your-tribe-profile-card/wiki/Werklog-%F0%9F%93%85#dag-1--sprint-7--datum-05-02-24)
+- [Dag 2 | Sprint 7 | Datum 06-02-24](https://github.com/driezie/connect-your-tribe-profile-card/wiki/Werklog-%F0%9F%93%85#dag-2--sprint-7--datum-06-02-24)
 
 # Logs
 
@@ -9,11 +11,11 @@ Bij deze werklog heb ik een dagelijkse bericht vermeld op welke dag wat ik heb i
 Vandaag hebben wij een workshop en uitleg gekregen over een server opzetten en werken met node.js. Hierbij hebben we ook informatie gekregen hoe je data van de api af kan halen door middel van een kleine demo. Onze opdracht is om de infomatie van onze profile-card van de eerste sprint ([bekijk hier]()) om deze te herbouwen via een API verbinding.
 
 ### wat heb je allemaal gedaan vandaag?
-- [x] Instructies gelezen vanuit [docs/instructions.md](https://github.com/driezie/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md)
-- [x] Instructies die hier zijn beschreven getest op de demo die hva al voor ons had klaargezet zodat we beter begrijpen hoe we een API verbinding kunnen maken ([bekijk hier de orginele code van fdnd voor profile-card](https://github.com/fdnd-task/connect-your-tribe-profile-card))
-- [x] Workshop van Justus gevolgd [bekijk presentatie](https://github.com/driezie/connect-your-tribe-profile-card/docs/S07W1-01-Sprintplanning-Connect-Your-tribe.pdf)
-- [x] Design en code gekopieerd van de [oude profile-card](https://github.com/driezie/your-tribe-profile-card) naar de [nieuwe profile-card](https://github.com/driezie/connect-your-tribe-profile-card)
-- [x] API verbinding gemaakt zodat de informatie komt vanuit [fdnd.directus.app -> persons](https://fdnd.directus.app/items/person/)
+- [x] **[Docu]** Instructies gelezen vanuit [docs/instructions.md](https://github.com/driezie/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md)
+- [x] **[Docu]** Instructies die hier zijn beschreven getest op de demo die hva al voor ons had klaargezet zodat we beter begrijpen hoe we een API verbinding kunnen maken ([bekijk hier de orginele code van fdnd voor profile-card](https://github.com/fdnd-task/connect-your-tribe-profile-card))
+- [x] **[Pre]** Workshop van Justus gevolgd [bekijk presentatie](https://github.com/driezie/connect-your-tribe-profile-card/docs/S07W1-01-Sprintplanning-Connect-Your-tribe.pdf)
+- [x] **[Github]** Design en code gekopieerd van de [oude profile-card](https://github.com/driezie/your-tribe-profile-card) naar de [nieuwe profile-card](https://github.com/driezie/connect-your-tribe-profile-card)
+- [x] **[Github + API]** API verbinding gemaakt zodat de informatie komt vanuit [fdnd.directus.app -> persons](https://fdnd.directus.app/items/person/)
 
 Ik heb een aantal keer hulp gevraagd om een goeie methode te gebruiken om custom json bestanden in de custom section toe te voegen. Dit heb ik gedaan door middel van:
 ```js
@@ -77,7 +79,45 @@ Voor het laten zien van de content op mijn webpagina staat er op mijn index.ejs:
 </section>
 ```
 
+## Dag 2 | Sprint 7 | Datum 06-02-24
 
+Vandaag wou ik naar school toe gaan voor eventuele hulp maar dat lukte niet vanwege een dier op het spoor die heel lang voor vertraging duurde. Ik had nog eens opnieuw door mijn code gekeken en ik zag dat ik heel veel gekopieerde css stylings had en dat alles heel erg door elkaar zat. Ik heb hierbij de hele css verschoont. Comments geplaatst, betere font toegevoegd, de nieuwe [text-wrap: balance;](https://web.dev/blog/interop-2024) toegevoegd ewn nog veel andere dingen.
 
+### wat heb je allemaal gedaan vandaag?
+- [x] **[CSS]** stylesheet aangepast naar 1 stylesheet
+- [x] **[CSS]** nieuwe font toegepast ([Figtree](https://fonts.google.com/specimen/Figtree))
+- [x] **[CSS]** Nieuwe :root layout gemaakt zodat je nu makkelijk dingen aan kan passen
+- [x] **[CSS]** Gekopieerde code herbouwd zodat het een betere structuur heeft
+- [x] **[HTML]** html verbouwd in een nieuwe layout om accesibility te verbeteren
+```css
+:root {
+    /* Default settings */
+    --bg-color: #f5f5f5f5;
+    --default-animation: 0.3s ease-in-out;
+    --default-font: 'Figtree', sans-serif, verdana;
+
+    /* Card settings */
+    --card-border-radius: 10px;
+    --card-gradient-color: #DCB16A;
+    --card-image: url('./images/card-cover.jpg');
+    --card-box-shadow: 0 0 20px 20px rgba(0, 0, 0, .1);
+    --card-color: #1A1C1D;
+    --card-default-text-color: white;
+
+    /* Card sizes */
+    --card-width: 400px;
+    --card-height: 600px;
+
+     /* Card back settings */
+    --card-back-title-color: #DCB16A;
+    --card-back-title-size: 1.5rem;
+    --card-back-padding: 0 3rem;
+    --card-buttons-transition: 0.25s;
+
+    /* Social media settings */
+    --card-socials-size: 1.75rem;
+    --card-socials-color: white;
+}
+```
 
 
