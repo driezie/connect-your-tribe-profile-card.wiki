@@ -11,11 +11,11 @@ Bij deze werklog heb ik een dagelijkse bericht vermeld op welke dag wat ik heb i
 Vandaag hebben wij een workshop en uitleg gekregen over een server opzetten en werken met node.js. Hierbij hebben we ook informatie gekregen hoe je data van de api af kan halen door middel van een kleine demo. Onze opdracht is om de infomatie van onze profile-card van de eerste sprint ([bekijk hier]()) om deze te herbouwen via een API verbinding.
 
 ### wat heb je allemaal gedaan vandaag?
-- [x] **[Docu]** Instructies gelezen vanuit [docs/instructions.md](https://github.com/driezie/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md)
-- [x] **[Docu]** Instructies die hier zijn beschreven getest op de demo die hva al voor ons had klaargezet zodat we beter begrijpen hoe we een API verbinding kunnen maken ([bekijk hier de orginele code van fdnd voor profile-card](https://github.com/fdnd-task/connect-your-tribe-profile-card))
-- [x] **[Pre]** Workshop van Justus gevolgd [bekijk presentatie](https://github.com/driezie/connect-your-tribe-profile-card/docs/S07W1-01-Sprintplanning-Connect-Your-tribe.pdf)
-- [x] **[Github]** Design en code gekopieerd van de [oude profile-card](https://github.com/driezie/your-tribe-profile-card) naar de [nieuwe profile-card](https://github.com/driezie/connect-your-tribe-profile-card)
-- [x] **[Github + API]** API verbinding gemaakt zodat de informatie komt vanuit [fdnd.directus.app -> persons](https://fdnd.directus.app/items/person/)
+- [x] **[DOC]** Instructies gelezen vanuit [docs/instructions.md](https://github.com/driezie/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md)
+- [x] **[DOC]** Instructies die hier zijn beschreven getest op de demo die hva al voor ons had klaargezet zodat we beter begrijpen hoe we een API verbinding kunnen maken ([bekijk hier de orginele code van fdnd voor profile-card](https://github.com/fdnd-task/connect-your-tribe-profile-card))
+- [x] **[PRE]** Workshop van Justus gevolgd [bekijk presentatie](https://github.com/driezie/connect-your-tribe-profile-card/docs/S07W1-01-Sprintplanning-Connect-Your-tribe.pdf)
+- [x] **[GH]** Design en code gekopieerd van de [oude profile-card](https://github.com/driezie/your-tribe-profile-card) naar de [nieuwe profile-card](https://github.com/driezie/connect-your-tribe-profile-card)
+- [x] **[GH+ API]** API verbinding gemaakt zodat de informatie komt vanuit [fdnd.directus.app -> persons](https://fdnd.directus.app/items/person/)
 
 Ik heb een aantal keer hulp gevraagd om een goeie methode te gebruiken om custom json bestanden in de custom section toe te voegen. Dit heb ik gedaan door middel van:
 ```js
@@ -81,10 +81,11 @@ Voor het laten zien van de content op mijn webpagina staat er op mijn index.ejs:
 
 ## Dag 2 | Sprint 7 | Datum 06-02-24
 
-Vandaag wou ik naar school toe gaan voor eventuele hulp maar dat lukte niet vanwege een dier op het spoor die heel lang voor vertraging duurde. Ik had nog eens opnieuw door mijn code gekeken en ik zag dat ik heel veel gekopieerde css stylings had en dat alles heel erg door elkaar zat. Ik heb hierbij de hele css verschoont. Comments geplaatst, betere font toegevoegd, de nieuwe [text-wrap: balance;](https://web.dev/blog/interop-2024) toegevoegd ewn nog veel andere dingen.
+Vandaag wou ik naar school toe gaan voor eventuele hulp maar dat lukte niet vanwege een dier op het spoor die heel lang voor vertraging duurde. Ik had nog eens opnieuw door mijn code gekeken en ik zag dat ik heel veel gekopieerde css stylings had en dat alles heel erg door elkaar zat. Ik heb hierbij de hele css verschoont. Comments geplaatst, betere font toegevoegd, de nieuwe [text-wrap: balance;](https://web.dev/blog/interop-2024) toegevoegd en nog veel andere dingen.
 
 ### wat heb je allemaal gedaan vandaag?
 - [x] **[CSS]** stylesheet aangepast naar 1 stylesheet
+- [x] **[CSS + NEW-TECH]** [text-wrap: balance;](https://web.dev/blog/interop-2024) toegevoegd
 - [x] **[CSS]** nieuwe font toegepast ([Figtree](https://fonts.google.com/specimen/Figtree))
 - [x] **[CSS]** Nieuwe :root layout gemaakt zodat je nu makkelijk dingen aan kan passen
 - [x] **[CSS]** Gekopieerde code herbouwd zodat het een betere structuur heeft
