@@ -8,6 +8,8 @@ Bij deze werklog heb ik een dagelijkse bericht vermeld op welke dag wat ik heb i
 # Logs
 
 ## Dag 1 | Sprint 7 | Datum 05-02-24
+[Bekijk commit b15a925 op 05-02-24](https://github.com/driezie/connect-your-tribe-profile-card/commit/b15a925952423caa38a3d14293092fdd442a868c)
+
 Vandaag hebben wij een workshop en uitleg gekregen over een server opzetten en werken met node.js. Hierbij hebben we ook informatie gekregen hoe je data van de api af kan halen door middel van een kleine demo. Onze opdracht is om de infomatie van onze profile-card van de eerste sprint ([bekijk hier]()) om deze te herbouwen via een API verbinding.
 
 ### wat heb je allemaal gedaan vandaag?
@@ -79,7 +81,8 @@ Voor het laten zien van de content op mijn webpagina staat er op mijn index.ejs:
 </section>
 ```
 
-## Dag 2 | Sprint 7 | Datum 06-02-24
+## Dag 2 | Sprint 7 | Datum 06-02-24 
+[Bekijk commit 947ce47 op 06-02-24](https://github.com/driezie/connect-your-tribe-profile-card/commit/947ce47254b5aaaf42e06f1cda920d0366d0332b)
 
 Vandaag wou ik naar school toe gaan voor eventuele hulp maar dat lukte niet vanwege een dier op het spoor die heel lang voor vertraging duurde. Ik had nog eens opnieuw door mijn code gekeken en ik zag dat ik heel veel gekopieerde css stylings had en dat alles heel erg door elkaar zat. Ik heb hierbij de hele css verschoont. Comments geplaatst, betere font toegevoegd, de nieuwe [text-wrap: balance;](https://web.dev/blog/interop-2024) toegevoegd en nog veel andere dingen.
 
