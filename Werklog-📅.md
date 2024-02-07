@@ -138,13 +138,12 @@ function turn() {
 ```
 
 ### wat heb je allemaal gedaan vandaag?
-- [x] **[JS]** `inert` toggle toegevoegd aan de javascript bestand bij het draaien van het kaartje
+- [x] **[JS + ACCESSIBILITY]** Variable `inert` toegevoegd zodat je niet aan de achterkant kan selecteren als je dat niet ziet en ook andersom
 - [x] **[CSS]** `pointer-events` verwijderd omdat dit iets was wat ik niet nodig had, maar die `inert`
 - [x] **[CSS]** Animaties toegevoegd op hele kaart
 - [x] **[CSS]** Achtergrond grid toegevoegd op de achtergrond die aanpast als de kaart omdraaid
 - [x] **[SEO]** `<%= social.name %>` toegevoegd aan de array in de API en toegevoegd aan de website bij de links van social media
 - [x] **[SEO]** Compressed en veranderd de foto van .jpg naar .webp
 - [x] **[META]** Meta tags toegevoegd om de vindbaarheid te verbeteren
-- [x] **[JS + ACCESSIBILITY]** Variable `inert` toegevoegd zodat je niet aan de achterkant kan selecteren als je dat niet ziet en ook andersom
 
 
