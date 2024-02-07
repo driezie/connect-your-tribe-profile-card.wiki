@@ -137,7 +137,7 @@ function turn() {
 }
 ```
 
-### wat heb je allemaal gedaan vandaag?
+### Wat heb je allemaal gedaan vandaag?
 - [x] **[JS + ACCESSIBILITY]** Variable `inert` toegevoegd zodat je niet aan de achterkant kan selecteren als je dat niet ziet en ook andersom
 - [x] **[CSS]** `pointer-events` verwijderd omdat dit iets was wat ik niet nodig had, maar die `inert`
 - [x] **[CSS]** Animaties toegevoegd op hele kaart
