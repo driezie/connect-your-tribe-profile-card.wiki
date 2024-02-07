@@ -18,7 +18,7 @@ Vandaag hebben wij een workshop en uitleg gekregen over een server opzetten en w
 - [x] **[DOC]** Instructies die hier zijn beschreven getest op de demo die hva al voor ons had klaargezet zodat we beter begrijpen hoe we een API verbinding kunnen maken ([bekijk hier de orginele code van fdnd voor profile-card](https://github.com/fdnd-task/connect-your-tribe-profile-card))
 - [x] **[PRE]** Workshop van Justus gevolgd [bekijk presentatie](https://github.com/driezie/connect-your-tribe-profile-card/docs/S07W1-01-Sprintplanning-Connect-Your-tribe.pdf)
 - [x] **[GH]** Design en code gekopieerd van de [oude profile-card](https://github.com/driezie/your-tribe-profile-card) naar de [nieuwe profile-card](https://github.com/driezie/connect-your-tribe-profile-card)
-- [x] **[GH+ API]** API verbinding gemaakt zodat de informatie komt vanuit [fdnd.directus.app -> persons](https://fdnd.directus.app/items/person/)
+- [x] **[GH + API]** API verbinding gemaakt zodat de informatie komt vanuit [fdnd.directus.app -> persons](https://fdnd.directus.app/items/person/)
 
 Ik heb een aantal keer hulp gevraagd om een goeie methode te gebruiken om custom json bestanden in de custom section toe te voegen. Dit heb ik gedaan door middel van:
 ```js
@@ -125,6 +125,8 @@ Vandaag wou ik naar school toe gaan voor eventuele hulp maar dat lukte niet vanw
 }
 ```
 ## Dag 3 | Sprint 7 | Datum 07-02-24
+[Bekijk commit 4c8b1b7 op 06-02-24](https://github.com/driezie/connect-your-tribe-profile-card/commit/4c8b1b7ccc04d333f4e5a7309a41216e217beea5)
+
 Vandaag had ik de `inert` feature toegevoegd die ik als eerste van Sanne kreeg maar ook uiteindelijk van krijn. Deze feature heb ik toegepast op de html en heb ik een toggle gegeven in de javascript:
 ```js
 function turn() {
@@ -138,5 +140,11 @@ function turn() {
 ### wat heb je allemaal gedaan vandaag?
 - [x] **[JS]** `inert` toggle toegevoegd aan de javascript bestand bij het draaien van het kaartje
 - [x] **[CSS]** `pointer-events` verwijderd omdat dit iets was wat ik niet nodig had, maar die `inert`
+- [x] **[CSS]** Animaties toegevoegd op hele kaart
+- [x] **[CSS]** Achtergrond grid toegevoegd op de achtergrond die aanpast als de kaart omdraaid
+- [x] **[SEO]** `<%= social.name %>` toegevoegd aan de array in de API en toegevoegd aan de website bij de links van social media
+- [x] **[SEO]** Compressed en veranderd de foto van .jpg naar .webp
+- [x] **[META]** Meta tags toegevoegd om de vindbaarheid te verbeteren
+- [x] **[JS + ACCESSIBILITY]** Variable `inert` toegevoegd zodat je niet aan de achterkant kan selecteren als je dat niet ziet en ook andersom
 
 
