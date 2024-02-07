@@ -4,6 +4,7 @@ Bij deze werklog heb ik een dagelijkse bericht vermeld op welke dag wat ik heb i
 
 - [Dag 1 | Sprint 7 | Datum 05-02-24](https://github.com/driezie/connect-your-tribe-profile-card/wiki/Werklog-%F0%9F%93%85#dag-1--sprint-7--datum-05-02-24)
 - [Dag 2 | Sprint 7 | Datum 06-02-24](https://github.com/driezie/connect-your-tribe-profile-card/wiki/Werklog-%F0%9F%93%85#dag-2--sprint-7--datum-06-02-24)
+- [Dag 3 | Sprint 7 | Datum 07-02-24](https://github.com/driezie/connect-your-tribe-profile-card/wiki/Werklog-%F0%9F%93%85#dag-2--sprint-7--datum-07-02-24)
 
 # Logs
 
@@ -123,5 +124,18 @@ Vandaag wou ik naar school toe gaan voor eventuele hulp maar dat lukte niet vanw
     --card-socials-color: white;
 }
 ```
+## Dag 3 | Sprint 7 | Datum 07-02-24
+Vandaag had ik de `inert` feature toegevoegd die ik als eerste van Sanne kreeg maar ook uiteindelijk van krijn. Deze feature heb ik toegepast op de html en heb ik een toggle gegeven in de javascript:
+```js
+function turn() {
+    document.getElementById("card").classList.toggle("turned");    
+    // This toggles the inert attribute on the back and front of the card to be active for a focus
+    document.querySelector(".back").toggleAttribute("inert");
+    document.querySelector(".front").toggleAttribute("inert");
+}
+```
+
+### wat heb je allemaal gedaan vandaag?
+- [x] **[JS]** inert toggle toegevoegd aan de javascript bestand bij het draaien van het kaartje
 
 
