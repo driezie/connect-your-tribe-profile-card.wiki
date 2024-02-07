@@ -136,7 +136,7 @@ function turn() {
 ```
 
 ### wat heb je allemaal gedaan vandaag?
-- [x] **[JS]** inert toggle toegevoegd aan de javascript bestand bij het draaien van het kaartje
-- [x] **[CSS]** pointer-events verwijderd omdat dit iets was wat ik niet nodig had, maar die inert
+- [x] **[JS]** `inert` toggle toegevoegd aan de javascript bestand bij het draaien van het kaartje
+- [x] **[CSS]** `pointer-events` verwijderd omdat dit iets was wat ik niet nodig had, maar die `inert`
 
 
