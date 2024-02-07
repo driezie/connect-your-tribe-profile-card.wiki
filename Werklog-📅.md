@@ -4,7 +4,7 @@ Bij deze werklog heb ik een dagelijkse bericht vermeld op welke dag wat ik heb i
 
 - [Dag 1 | Sprint 7 | Datum 05-02-24](https://github.com/driezie/connect-your-tribe-profile-card/wiki/Werklog-%F0%9F%93%85#dag-1--sprint-7--datum-05-02-24)
 - [Dag 2 | Sprint 7 | Datum 06-02-24](https://github.com/driezie/connect-your-tribe-profile-card/wiki/Werklog-%F0%9F%93%85#dag-2--sprint-7--datum-06-02-24)
-- [Dag 3 | Sprint 7 | Datum 07-02-24](https://github.com/driezie/connect-your-tribe-profile-card/wiki/Werklog-%F0%9F%93%85#dag-2--sprint-7--datum-07-02-24)
+- [Dag 3 | Sprint 7 | Datum 07-02-24](https://github.com/driezie/connect-your-tribe-profile-card/wiki/Werklog-%F0%9F%93%85#dag-3--sprint-7--datum-07-02-24)
 
 # Logs
 
