@@ -14,5 +14,5 @@
 # DOD
  - [x] Je hebt je visitekaartje gemaakt met node
  - [x] Je kaartje gebruikt gegevens uit de rest api op whois.fdnd.nl
- - [ ] Je kaartje is gepubliceerd via cyclic.sh
+ - [x] Je kaartje is gepubliceerd via cyclic.sh
  - [ ] Het eindresultaat en iteratieve werkwijze is gedocumenteerd in de wiki
