@@ -184,7 +184,7 @@ Hier zie je de lijst van de criteria die ik moet voldoen:
  - [x] Je hebt je visitekaartje gemaakt met node
  - [x] Je kaartje gebruikt gegevens uit de rest api op whois.fdnd.nl
  - [x] Je kaartje is gepubliceerd via cyclic.sh
- - [ ] Het eindresultaat en iteratieve werkwijze is gedocumenteerd in de wiki
+ - [x] Het eindresultaat en iteratieve werkwijze is gedocumenteerd in de wiki
 
 
 
