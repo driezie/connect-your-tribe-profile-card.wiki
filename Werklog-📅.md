@@ -169,7 +169,7 @@ Ik heb ook even met de docenten overlegt over het aantal programeren over deze s
 Ik heb issues geschoten op:
 - [Default styling voor a knoppen of buttons #2 -> WhackyTomD](https://github.com/TomDeeterink1/connect-your-tribe-profile-card/issues/2)
 - [Javascript in index.ejs #1 -> WhackyTomD](https://github.com/TomDeeterink1/connect-your-tribe-profile-card/issues/1)
-
+- [Responsiveheid van je kaartje #2 -> Daan645](https://github.com/Daan645/connect-your-tribe-profile-card/issues/2)
 
 
 Hier zie je de lijst van de criteria die ik moet voldoen:
