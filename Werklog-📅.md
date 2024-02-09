@@ -166,10 +166,13 @@ Ik heb op de laatste dag ook nog even dubbel gecheckt of ik alle DOD had gedaan.
 
 Ik heb ook even met de docenten overlegt over het aantal programeren over deze sprint, want ik vind in mijn mening dat we in 1 week erg veel documentatie moeten maken, complete herontwerp moeten maken en een nieuwe visitekaartje moeten maken. Maar hij zei dat je hier meer van leert om op te letten met hoeveel werk je eventueel kunt krijgen, de herontwerp hoefde niet alleen als je genoeg tijd ervoor had. Voor de rest zei hij dat ik eventueel ook nog de verschillende pagina's in mijn wiki ook in 1 wiki page kon zetten zodat alles op 1 plek staat en niet 5 verschillende paginas.
 
+Ook heb ik mijn portflow gemaakt:
+- [Portflow | 2.4.3 Connect Your Tribe - Profile Card](https://dlo.mijnhva.nl/d2l/common/dialogs/quickLink/quickLink.d2l?ou=6606&type=lti&rcode=5A5AD6A8-DE14-49BB-9121-D347F48A3226-1581090&srcou=6606&launchFramed=1&framedName=Portflow)
+
 Ik heb issues geschoten op:
-- [Default styling voor a knoppen of buttons #2 -> WhackyTomD](https://github.com/TomDeeterink1/connect-your-tribe-profile-card/issues/2)
-- [Javascript in index.ejs #1 -> WhackyTomD](https://github.com/TomDeeterink1/connect-your-tribe-profile-card/issues/1)
-- [Responsiveheid van je kaartje #2 -> Daan645](https://github.com/Daan645/connect-your-tribe-profile-card/issues/2)
+- [Issue | Default styling voor a knoppen of buttons #2 -> WhackyTomD](https://github.com/TomDeeterink1/connect-your-tribe-profile-card/issues/2)
+- [Issue | Javascript in index.ejs #1 -> WhackyTomD](https://github.com/TomDeeterink1/connect-your-tribe-profile-card/issues/1)
+- [Issue | Responsiveheid van je kaartje #2 -> Daan645](https://github.com/Daan645/connect-your-tribe-profile-card/issues/2)
 
 
 Hier zie je de lijst van de criteria die ik moet voldoen:
