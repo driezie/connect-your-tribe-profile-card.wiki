@@ -173,6 +173,8 @@ Ik heb issues geschoten op:
 - [Issue | Default styling voor a knoppen of buttons #2 -> WhackyTomD](https://github.com/TomDeeterink1/connect-your-tribe-profile-card/issues/2)
 - [Issue | Javascript in index.ejs #1 -> WhackyTomD](https://github.com/TomDeeterink1/connect-your-tribe-profile-card/issues/1)
 - [Issue | Responsiveheid van je kaartje #2 -> Daan645](https://github.com/Daan645/connect-your-tribe-profile-card/issues/2)
+- [Issue | Responsive kaartje #6 -> J3SS3HVA](https://github.com/J3SS3HVA/connect-your-tribe-profile-card/issues/6)
+
 
 
 Hier zie je de lijst van de criteria die ik moet voldoen:
