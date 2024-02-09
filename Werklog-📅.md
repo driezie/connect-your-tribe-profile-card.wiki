@@ -162,7 +162,11 @@ Vandaag heb ik getest met 3 klasgenoten. Deze hebben issues gepost op mijn repos
  
 
 ### Laatste check DOD
-Ik heb op de laatste dag ook nog even dubbel gecheckt of ik alle DOD had gedaan. Deze heb ik allemaal afgevinkt en/of verbeterd. Hier zie je de lijst van de criteria die ik moet voldoen:
+Ik heb op de laatste dag ook nog even dubbel gecheckt of ik alle DOD had gedaan. Deze heb ik allemaal afgevinkt en/of verbeterd. 
+
+Ik heb ook even met de docenten overlegt over het aantal programeren over deze sprint, want ik vind in mijn mening dat we in 1 week erg veel documentatie moeten maken, complete herontwerp moeten maken en een nieuwe visitekaartje moeten maken. Maar hij zei dat je hier meer van leert om op te letten met hoeveel werk je eventueel kunt krijgen, de herontwerp hoefde niet alleen als je genoeg tijd ervoor had. Voor de rest zei hij dat ik eventueel ook nog de verschillende pagina's in mijn wiki ook in 1 wiki page kon zetten zodat alles op 1 plek staat en niet 5 verschillende paginas.
+
+Hier zie je de lijst van de criteria die ik moet voldoen:
 
  - [x] Je hebt je visitekaartje gemaakt met node
  - [x] Je kaartje gebruikt gegevens uit de rest api op whois.fdnd.nl
