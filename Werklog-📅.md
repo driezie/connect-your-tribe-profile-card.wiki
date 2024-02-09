@@ -147,3 +147,20 @@ function turn() {
 - [x] **[META]** Meta tags toegevoegd om de vindbaarheid te verbeteren
 
 
+## Dag 4 | Sprint 7 | Datum 08-02-24
+Vandaag heb ik een aantal testen gedaan. Deze heb ik nog niet in mijn wiki volledig gezet maar wil hier morgen meer doorgaan. Ik heb een acccesibility test gedaan, validator testen gedaan en lighthousetesten gedaan voor mobiel maar ook voor desktop. Deze resultaten waren er gelukkig niet veel maar komen te staat in mijn testen wiki. Het testen door studenten wil ik morgen doen omdat ik vandaag via huis werk.
+
+
+### Wat heb je allemaal gedaan vandaag?
+- [x] **[ACC]** Testen gedaan door middel van een [w3c validator](https://validator.w3.org/).
+- [x] **[ACC]** Voer een lighthouse accessibility test uit, vergeet niet de handmatige tests!
+- [x] **[ACC]** Accessibility testen gedaan, (Dit is via voice-reader en door de pagina gegaan met mijn ogen dicht)
+- [x] **[ACC]** [A11Y test](https://www.a11yproject.com/) gedaan
+
+
+
+
+
+
+
+
