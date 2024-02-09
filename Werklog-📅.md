@@ -178,7 +178,11 @@ Ik heb issues geschoten op:
 - [Issue | Responsiveheid van je kaartje #2 -> Daan645](https://github.com/Daan645/connect-your-tribe-profile-card/issues/2)
 - [Issue | Responsive kaartje #6 -> J3SS3HVA](https://github.com/J3SS3HVA/connect-your-tribe-profile-card/issues/6)
 
-
+Issues gekregen:
+- [Issue | Tops over je profile card #5 -> J3SS3HVA](https://github.com/driezie/connect-your-tribe-profile-card/issues/5)
+- [Issue | Code -Check #2 ->iBadr49](https://github.com/driezie/connect-your-tribe-profile-card/issues/2)
+- [Issue | [ISSUE] Root op volgorde maken #3 -> TomDeeterink1](https://github.com/driezie/connect-your-tribe-profile-card/issues/3)
+- [Issue | [ISSUE] Script valt buiten de body #4 -> J3SS3HVA](https://github.com/driezie/connect-your-tribe-profile-card/issues/4)
 
 Hier zie je de lijst van de criteria die ik moet voldoen:
 
