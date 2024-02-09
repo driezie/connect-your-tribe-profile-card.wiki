@@ -170,6 +170,7 @@ Ik heb ook even met de docenten overlegt over het aantal programeren over deze s
 
 Ook heb ik mijn portflow gemaakt:
 - [Portflow | 2.4.3 Connect Your Tribe - Profile Card](https://dlo.mijnhva.nl/d2l/common/dialogs/quickLink/quickLink.d2l?ou=6606&type=lti&rcode=5A5AD6A8-DE14-49BB-9121-D347F48A3226-1581090&srcou=6606&launchFramed=1&framedName=Portflow)
+- [Portflow | 2.5.3 Connect Your Tribe - Profile Card](https://dlo.mijnhva.nl/d2l/common/dialogs/quickLink/quickLink.d2l?ou=6606&type=lti&rcode=5A5AD6A8-DE14-49BB-9121-D347F48A3226-1581090&srcou=6606&launchFramed=1&framedName=Portflow)
 
 Ik heb issues geschoten op:
 - [Issue | Default styling voor a knoppen of buttons #2 -> WhackyTomD](https://github.com/TomDeeterink1/connect-your-tribe-profile-card/issues/2)
