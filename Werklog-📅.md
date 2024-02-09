@@ -157,7 +157,17 @@ Vandaag heb ik een aantal testen gedaan. Deze heb ik nog niet in mijn wiki volle
 - [x] **[ACC]** Accessibility testen gedaan, (Dit is via voice-reader en door de pagina gegaan met mijn ogen dicht)
 - [x] **[ACC]** [A11Y test](https://www.a11yproject.com/) gedaan
 
+## Dag 5 | Sprint 7 | Datum 09-02-24
+Vandaag heb ik getest met 3 klasgenoten. Deze hebben issues gepost op mijn repository. Deze heb ik in mijn projecten trello gezet als deze belangrijk genoeg waren om nog gefixed te worden op het laatste dag. Ik heb ook nog even snel de handmatige testen gedaan omdat ik vergeten was om dit nog te doen
+ 
 
+### Laatste check DOD
+Ik heb op de laatste dag ook nog even dubbel gecheckt of ik alle DOD had gedaan. Deze heb ik allemaal afgevinkt en/of verbeterd. Hier zie je de lijst van de criteria die ik moet voldoen:
+
+ - [x] Je hebt je visitekaartje gemaakt met node
+ - [x] Je kaartje gebruikt gegevens uit de rest api op whois.fdnd.nl
+ - [x] Je kaartje is gepubliceerd via cyclic.sh
+ - [ ] Het eindresultaat en iteratieve werkwijze is gedocumenteerd in de wiki
 
 
 
